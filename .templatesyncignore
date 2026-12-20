@@ -32,6 +32,16 @@ requirements.txt
 # Your integration's own tools; mise.toml holds the blueprint's and does get synced.
 .config/mise/conf.d/project.toml
 
+# ── Claude Code allow rules ──────────────────────────────────
+# Your project's own allow rules; bootstrap adds them to the gitignored
+# .claude/settings.local.json. .claude/settings.json does get synced.
+.claude/settings.project.json
+
+# ── Markdown ignores ─────────────────────────────────────────
+# Markdown your project keeps away from Prettier and markdownlint; .prettierignore and
+# .markdownlint-cli2.jsonc hold the blueprint's and do get synced.
+.markdownignore
+
 # ── VS Code workspace settings ───────────────────────────────
 # Where you add your own debug configurations and tasks.
 .vscode/launch.json
@@ -51,8 +61,12 @@ DEPENDENCIES.md
 # script/prune-blueprint) and these entries stop the sync from reinstating them.
 initialize.sh
 script/tests/test_initialize.py
+script/import-overlay
+script/tests/test_import_overlay.py
 docs/blueprint/
 .agents/skills/blueprint-skill-maintenance/
+script/blueprint-workspace
+ha-blueprint.code-workspace
 
 # ── AI agent instruction files ───────────────────────────────
 # Project-identity files are customized during initialization and must not be
@@ -66,17 +80,18 @@ CLAUDE.md
 # Skills under .agents/skills/ use generic placeholders and ARE safely synced,
 # so you keep receiving blueprint improvements.
 #
-# Skills YOU add are never touched — template sync only overwrites files that
-# changed upstream, and a directory the blueprint does not have is not one of
-# them. No entry needed.
+# Skills YOU add are never touched — the blueprint does not have them, so the
+# sync brings nothing that could replace them. No entry needed.
+# The exception is a name the blueprint retired: RETIRED_PATHS in script/prune-blueprint.
+# A blueprint file you edit without listing it here is reverted by the next sync.
 #
 # To take ownership of a blueprint skill (your edits win, and you keep it
 # current yourself), or to switch one off, uncomment and adjust:
 #
-# .agents/skills/ha-testing/
-# .agents/skills/ha-release/
+# .agents/skills/blueprint-tooling/
+# .agents/skills/blueprint-scaffold/
 #
-# See .agents/skills/README.md → "Customizing in your own repository".
+# See .agents/README.md → "Customizing in your own repository".
 
 # ── Project governance ────────────────────────────────────────
 # Shipped once with the blueprint, then owned by the integration maintainer.
@@ -114,9 +129,10 @@ script/hooks/
 .devcontainer/antigravity/
 
 # ── Release management ───────────────────────────────────────
-# Release Please configuration is project-specific
+# Release Please configuration and the release notes' own header and footer are project-specific
 release-please-config.json
 .release-please-manifest.json
+.github/release-notes/
 
 # ── Local Home Assistant development config ──────────────────
 # Your local HA instance config (credentials, test devices, etc.)
@@ -145,13 +161,3 @@ uv.lock
 # Issue templates are shipped once with the blueprint and then
 # maintained per-project. They don't need to be kept in sync.
 .github/ISSUE_TEMPLATE/
-
-# ── Added by script/prune-blueprint ──────────────────────────
-script/import-overlay
-script/tests/test_import_overlay.py
-
-# ── Added by script/prune-blueprint ──────────────────────────
-script/blueprint-workspace
-ha-blueprint.code-workspace
-.claude/settings.project.json
-.markdownignore

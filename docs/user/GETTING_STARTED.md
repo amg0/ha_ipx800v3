@@ -4,7 +4,7 @@ This guide will help you install and set up the My IPX800 V3 custom integration 
 
 ## Prerequisites
 
-- Home Assistant 2026.10.0 or newer
+- Home Assistant 2026.11.0 or newer
 - Network connectivity to [external service/device]
 
 ## Installation
@@ -15,18 +15,7 @@ This guide will help you install and set up the My IPX800 V3 custom integration 
 2. Add this repository as a custom repository: `https://github.com/amg0/ha_ipx800v3`, category "Integration". The Marketplace asks you to connect a GitHub account for repositories outside its catalog.
 3. Open "My IPX800 V3" and click "Download"
 
-A restart is not needed for the first installation; updates and removal ask for one.
-
-### Via HACS (before Home Assistant 2026.11)
-
-1. Open HACS in your Home Assistant instance
-2. Click the three dots in the top right corner
-3. Select "Custom repositories"
-4. Add this repository URL: `https://github.com/amg0/ha_ipx800v3`
-5. Set category to "Integration"
-6. Click "Add"
-7. Find "My IPX800 V3" in the list and click "Download"
-8. Restart Home Assistant
+A restart is not needed for the first installation; updates and removal ask for one. An installation made through HACS earlier carries over to the Marketplace on its own.
 
 ### Manual Installation
 

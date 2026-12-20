@@ -4,7 +4,6 @@
 [![GitHub Activity][commits-shield]][commits]
 [![License][license-shield]](LICENSE)
 
-[![hacs][hacsbadge]][hacs]
 ![Project Maintenance][maintenance-shield]
 
 [![BuyMeCoffee][buymecoffeebadge]][buymecoffee]
@@ -65,16 +64,18 @@ Not Yet Implemented Features:
 
 ### Step 1: Install the Integration
 
-**Prerequisites:** This integration requires [HACS](https://hacs.xyz/) (Home Assistant Community Store) to be installed.
+**Prerequisites:** Home Assistant 2026.11 or newer (with the built-in Marketplace). An installation made through HACS earlier carries over to the Marketplace on its own.
 
-Click the button below to open the integration directly in HACS:
+Click the button below to open this repository in the Marketplace:
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=amg0&repository=ha_ipx800v3&category=integration)
+[![Open your Home Assistant instance and open a repository inside the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=amg0&repository=ha_ipx800v3&category=integration)
+
+Or add it manually in **Settings** → **Marketplace** as a custom repository: `https://github.com/amg0/ha_ipx800v3` (category: **Integration**).
 
 Then:
 
 1. Click "Download" to install the integration
-2. **Restart Home Assistant** (required after installation)
+2. **Restart Home Assistant** (if prompted after installation)
 
 > [!NOTE]
 > The My Home Assistant redirect will first take you to a landing page. Click the button there to open your Home Assistant instance.
@@ -82,7 +83,7 @@ Then:
 <details>
 <summary><strong>Manual Installation (Advanced)</strong></summary>
 
-If you prefer not to use HACS:
+If you prefer not to use the Marketplace:
 
 1. Download the `custom_components/my_ipx800v3/` folder from this repository
 2. Copy it to your Home Assistant's `custom_components/` directory
@@ -260,7 +261,7 @@ relay_columns: 4
 input_columns: 4
 ```
 
-## Custom Services
+## Custom Actions
 
 The integration provides services for advanced automation:
 
@@ -519,8 +520,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 [commits-shield]: https://img.shields.io/github/commit-activity/y/amg0/ha_ipx800v3.svg?style=for-the-badge
 [commits]: https://github.com/amg0/ha_ipx800v3/commits/main
-[hacs]: https://github.com/hacs/integration
-[hacsbadge]: https://img.shields.io/badge/HACS-Default-orange.svg?style=for-the-badge
 [license-shield]: https://img.shields.io/github/license/amg0/ha_ipx800v3.svg?style=for-the-badge
 [maintenance-shield]: https://img.shields.io/badge/maintainer-%40amg0-blue.svg?style=for-the-badge
 [releases-shield]: https://img.shields.io/github/release/amg0/ha_ipx800v3.svg?style=for-the-badge

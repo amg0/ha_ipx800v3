@@ -6,5 +6,16 @@
     "owner": "amg0",
     "repository": "ha_ipx800v3",
     "author": "amg0"
-  }
+  },
+  "skipped": [
+    "user-docs-mapping",
+    "readme-marketplace-markers",
+    "readme-marketplace-page",
+    "translation-test",
+    "readme-seals",
+    "built-on-topic",
+    "repository-settings",
+    "squash-pull-requests"
+  ],
+  "reviewed": "2ccae366af6a92a5169925f2fa9730a6e83c50bb"
 }

@@ -9,13 +9,14 @@ It handles fetching state from globalstatus.xml and controlling outputs.
 
 import asyncio
 import contextlib
+import logging
 import socket
 from typing import Any
 import xml.etree.ElementTree as ET
 
 import aiohttp
 
-from custom_components.my_ipx800v3.const import LOGGER
+LOGGER = logging.getLogger(__name__)
 
 
 class MyIPX800V3ApiClientError(Exception):
