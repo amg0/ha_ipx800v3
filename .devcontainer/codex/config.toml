@@ -1,0 +1,2 @@
+# Codex cuts project instructions off at 32 KiB; kept in sync with .codex/config.toml and script/tests/test_codex_doc_limit.py.
+project_doc_max_bytes = 65536
