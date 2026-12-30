@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.2](https://github.com/amg0/ha_ipx800v3/compare/v0.7.1...v0.7.2) (2026-12-20)
+
+
+### 🎉 What's new
+
+* fix github lint issues ([375084c](https://github.com/amg0/ha_ipx800v3/commit/375084c2e3ebfe9fdc1608fb46c464a4b586c1ca))
+* template sync fixes ([3c0082c](https://github.com/amg0/ha_ipx800v3/commit/3c0082c3c7fb55be1b36f27ce6c6fd63182c3718))
+
 ## [0.7.1](https://github.com/amg0/ha_ipx800v3/compare/v0.7.0...v0.7.1) (2026-11-24)
 
 
